@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .main {
+            background-image: url('https://obmontessori.orangeapps.ph/landing/obmontessori/images/Greenhills%20Facade.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            min-height: 50vh;
+            padding: 3rem 0;
+        }
+
+        .hero-box {
+            background-color: rgba(0, 0, 0, 0.65);
+            max-width: 600px;
+            width: 90%;
+        }
+
+        .hero-box h2 {
+            margin-bottom: 1.5rem;
+        }
+
+        .hero-box table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0 10px;  
+        }
+
+        .hero-box th,
+        .hero-box td {
+            padding: 12px 16px;       
+            text-align: left;
+            vertical-align: top;
+            line-height: 1.6;        
+        }
+
+        footer {
+            background-color: #888;
+            padding: 10px;
+            text-align: center;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+<!-- NAVIGATION SECTION -->
+    <nav class="navbar navbar-expand-sm  navbar-dark bg-dark">
+    <div class="container-fluid">
+    <a class="navbar-brand" href="javascript:void(0)"> 
+    <img src="logo.png" width="55"></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mynavbar">
+        <ul class="navbar-nav me-auto">
+        <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="page2.html"> Courses Offered Page</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="page3.html">Enroll</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="page4.html">Contact Us</a>
+        </li>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="page5.html">Group Members</a>
+        </li>
+        </ul>
+        <form class="d-flex">
+        <button class="btn btn-primary" type="button">My Portal</button>
+        </form>
+    </div>
+    </div>
+    </nav>
+
+    <div class="container-fluid main d-flex justify-content-center align-items-center">
+        <div class="hero-box text-center text-white p-5 rounded-2 shadow">
+            <h2>Group Members</h2>
+
+            <table>
+                <tr>
+                    <th>Profile</th>
+                    <th>Role</th>
+                    <th>Description</th>
+                </tr>
+                <tr>
+                    <td><img src="https://lh3.googleusercontent.com/a-/ALV-UjUl7rxJxrullYDCR6tdVNOsU0hFZ_enRmYPD3_2n7vZ_jCTn5UK=s88-w88-h88-c-k-no" alt="zara"></td>
+                    <td>Lead Developer/Repository Manager</td>
+                    <td>Created repository in GitHub and helped groupmates with their code.</td>
+                </tr>
+                <tr>
+                    <td><img src="https://lh3.googleusercontent.com/a/ACg8ocKPON8ncgMPhlzCZfiFQxKNoMppDYo2vdNQk1Q42JIQPlsTLw=s88-w88-h88-c-k-no" alt="emiko"></td>
+                    <td>Forms & Interactive Developer</td>
+                    <td>Created page 4 and 3 of website.</td>
+                </tr>
+                <tr>
+                    <td><img src="https://lh3.googleusercontent.com/a-/ALV-UjXX_MffeRgPVonp4UvW1tNUUQ9uElu0qiqVVTasCM_JFig-9_QI8nlmNCKOct1vWpZBlXssZKo__WBmZQpdgg6O-S63-eVNmRQ9pW75q3Aba5PxnejT6oEeCQk134dzVWna4gXjhFaJSG8KbLx-iAzpM-uipMFp7aL7Vq4xEOoIpJ2diswT6L9MLiLYYgjN8SJvBvucaki946SDaG2jvX3ShyZa8BIhAUY9ynZhUEgxICEMEgoBmek4ELi-A5dAethWC3hC8XKN-RI_PjtBfWPPTmLcPWftHcl0iPsFy3-THhqqPCmqPF_fRhjpbmO5HmTz6AdbZ1guh677LI657xdLqVikPG_R08UT43_vF_is-0lOSsRgZXjJfuc8KtwU6_SDQDEX0edgJzit8EMu-zF7QUUm6RSkyf4777dg6IjedEZe3BQxhDDGyhBnuU8x-AIGyXUKXwUcEC_o3z2kHgw0wWfd68xs7z0K_DeglDQb8yA9JrJxW-VHuvqIY9CiEkhVpDG-xB_XPFSKNtIdPs45JvZbqgmZNac0DbDSHnAZTm3cCdSQ3Nlw6YK28ojltJ-GG5Ims9VEjMT4sEPQunX65QKXuxTaqaANGTBY1VVfiB9qfSrer1oiSc93lRYfyM1TUscl8af6mR826yDJDE9SgMpdLaH1omJSTaagPD2dzK2WOxRCRpZWjXWXHT8bz6GImDTk6MnBVjpngg16sBmLwJ9jDWFLk6zSQ2Qb8sX059XPoHyX9RFsP9f5FZMTEM8CUeBKSaxnx0-AcvthXWAjXzPE18xFrfw5zdMILCcC_6nJ46mP7BUqCgYbZjkeVi67d9sjI0qSqVLkMUYd7vMENSxRwarN220D8EG9-HK5Hs11MPJidl_ZbntBw2XpI_tjcXXgLq91IFSeJhpXtrozK368q3IZhgkUEm61tZ3li2oTshZ-skeowzCvzM_fxdhcdeW5oIeaDwGG474QhyOpOFC_i-77SRZ9QShwOj6wTjgUidpmFfGe6YIL5rncvNbQ2PZNeiE1l7xanlryQARqNp5zfEgh3qDoJYVMhheLUBevXb2JfTpZMZcWig=s88-w88-h88-c-k-no" alt="railey"></td>
+                    <td>Courses & Programs Developer, Ui/UX & Documentation Developer</td>
+                    <td>Created page 5 and 2 of website.</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+    <footer class="bg-dark">
+        <p class="text-center mt-3 mb-0">ICT 2026-2027</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
