@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .main {
+            background-image: url('https://obmontessori.orangeapps.ph/landing/obmontessori/images/Greenhills%20Facade.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            min-height: 50vh;
+            padding: 3rem 0;
+        }
+
+        .hero-box {
+            background-color: rgba(0, 0, 0, 0.65);
+            max-width: 600px;
+            width: 90%;
+        }
+
+        .hero-box h2 {
+            margin-bottom: 1.5rem;
+        }
+
+        .hero-box table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0 10px;  
+        }
+
+        .hero-box th,
+        .hero-box td {
+            padding: 12px 16px;       
+            text-align: left;
+            vertical-align: top;
+            line-height: 1.6;        
+        }
+
+        footer {
+            background-color: #888;
+            padding: 10px;
+            text-align: center;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+<!-- NAVIGATION SECTION -->
+    <nav class="navbar navbar-expand-sm  navbar-dark bg-dark">
+    <div class="container-fluid">
+    <a class="navbar-brand" href="javascript:void(0)"> 
+    <img src="logo.png" width="55"></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mynavbar">
+        <ul class="navbar-nav me-auto">
+        <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="page2.html"> Courses Offered Page</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="page3.html">Enroll</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="page4.html">Contact Us</a>
+        </li>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="page5.html">Group Members</a>
+        </li>
+        </ul>
+        <form class="d-flex">
+        <button class="btn btn-primary" type="button">My Portal</button>
+        </form>
+    </div>
+    </div>
+    </nav>
+
+    <div class="container-fluid main d-flex justify-content-center align-items-center">
+        <div class="hero-box text-center text-white p-5 rounded-2 shadow">
+            <h2>COURSES OFFERED</h2>
+
+            <table>
+                <tr>
+                    <th>Level</th>
+                    <th>Grade</th>
+                    <th>Core Focus</th>
+                </tr>
+                <tr>
+                    <td>Casa</td>
+                    <td>Junior Casa, Junior Advanced Casa, Advanced Casa</td>
+                    <td>Independence, daily life skills, sensorial play, and early reading/math using child-sized materials.</td>
+                </tr>
+                <tr>
+                    <td>Primary</td>
+                    <td>Grade 1-3</td>
+                    <td>Abstract reasoning and Cosmic Education, connecting math, science, language, and geography into a unified whole.</td>
+                </tr>
+                <tr>
+                    <td>Intermediate</td>
+                    <td>Grade 4-6</td>
+                    <td>Universal responsibility, care for life/environment, science &amp; inventions, leadership, and teamwork.</td>
+                </tr>
+                <tr>
+                    <td>JHS</td>
+                    <td>Grade 7-10</td>
+                    <td>Emotional and social development, adult responsibilities, critical problem-solving, communication, and early economic independence.</td>
+                </tr>
+                <tr>
+                    <td>SHS</td>
+                    <td>Grade 11-12</td>
+                    <td>Uses a GAS Plus (General Academic Strand Plus) curriculum for broad career exploration and local or international college readiness.</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+    <footer class="bg-dark">
+        <p class="text-center mt-3 mb-0">ICT 2026-2027</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
